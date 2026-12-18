@@ -133,6 +133,13 @@ or the property's string initializer.
 - ``BorderRight``
 - ``BorderColor``
 - ``BorderRadius``
+- ``BorderTopLeftRadius``
+- ``BorderTopRightRadius``
+- ``BorderBottomLeftRadius``
+- ``BorderBottomRightRadius``
+- ``BorderCollapse``
+- ``BorderCollapseValue``
+- ``BorderSpacing``
 - ``BorderStyle``
 - ``BorderWidth``
 - ``Outline``

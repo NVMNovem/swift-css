@@ -746,3 +746,17 @@ private func requirePropertyType<Property: CSSProperty>(_: Property.Type) {}
         """
     )
 }
+
+@Test func tablePropertiesRenderCSS() {
+    #expect(BorderCollapse(.collapse).render() == "border-collapse: collapse;")
+    #expect(BorderCollapse(.separate).render() == "border-collapse: separate;")
+    #expect(BorderSpacing(.px(4)).render() == "border-spacing: 4px;")
+    #expect(BorderSpacing(.zero, .px(8)).render() == "border-spacing: 0 8px;")
+}
+
+@Test func cornerRadiusPropertiesRenderCSS() {
+    #expect(BorderTopLeftRadius(.px(5)).render() == "border-top-left-radius: 5px;")
+    #expect(BorderTopRightRadius(.px(5)).render() == "border-top-right-radius: 5px;")
+    #expect(BorderBottomLeftRadius(.rem(1)).render() == "border-bottom-left-radius: 1rem;")
+    #expect(BorderBottomRightRadius(.percent(50)).render() == "border-bottom-right-radius: 50%;")
+}
