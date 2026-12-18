@@ -83,12 +83,18 @@ dedicated property wrapper.
 - ``BackgroundColor``
 - ``Border``
 - ``BorderBottom``
+- ``BorderBottomLeftRadius``
+- ``BorderBottomRightRadius``
+- ``BorderCollapse``
 - ``BorderColor``
 - ``BorderLeft``
 - ``BorderRadius``
 - ``BorderRight``
+- ``BorderSpacing``
 - ``BorderStyle``
 - ``BorderTop``
+- ``BorderTopLeftRadius``
+- ``BorderTopRightRadius``
 - ``BorderWidth``
 - ``Bottom``
 - ``BoxShadow``
@@ -159,6 +165,7 @@ dedicated property wrapper.
 - ``Time``
 - ``Angle``
 - ``AlignItemsValue``
+- ``BorderCollapseValue``
 - ``BoxOrientValue``
 - ``AlignSelfValue``
 - ``BoxSizingValue``
